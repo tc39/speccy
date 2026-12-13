@@ -50577,7 +50577,7 @@
       "producible": true,
       "usage": {
         "ecma262": 991,
-        "ecma402": 60,
+        "ecma402": 64,
         "ecma426": 6
       },
       "inLatest": true,
